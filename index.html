@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food POS</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body style="background-color:#181A22">
+
+
+
+
+    <div class="flex w-[1194px] min-h-[834px]">
+
+       
+       <aside class="sticky top-0 self-start w-[104px] h-screen bg-[#1F1D2B] shrink-0 rounded-[20px]">
+
+   
+    <img 
+        src="./images/Logo.png"
+        alt="Food POS Logo"
+        class="absolute left-6 top-6 w-14 h-14 object-contain"
+    >
+  
+<div class="absolute left-3 top-24 w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+    <img
+        src="./images/Home.svg"
+        alt="Home"
+        class="absolute left-7 top-[39px] w-6 h-6 brightness-0 invert object-contain"
+          transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+        
+    >
+
+</div>
+
+    <div class="group absolute left-3 top-[198px] w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+        <img
+            src="./images/Discount.svg"
+            alt="Discount"
+            class="absolute left-7 top-[39px] w-6 h-6 object-contain"
+           transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+        >
+
+    </div>
+  
+    <div class="absolute left-3 top-[300px] w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+        <img
+            src="./images/Dashboardr.svg"
+            alt="Dashboard"
+            class="absolute left-7 top-[39px] w-6 h-6 object-contain"
+            transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+            
+        >
+
+    </div>
+
+    <div class="absolute left-3 top-[402px] w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+        <img
+            src="./images/Message.svg"
+            alt="Message"
+            class="absolute left-7 top-[39px] w-6 h-6 object-contain"
+              transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+        >
+
+    </div>
+
+  <div class="absolute left-3 top-[500px] w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+        <img
+            src="./images/Notification.svg"
+            alt="Notification"
+            class="absolute left-7 top-[39px] w-6 h-6 object-contain"
+              transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+        >
+</div>
+
+ <div class="absolute left-3 top-[602px] w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+        <img
+            src="./images/Setting.svg"
+            alt="Setting"
+            class="absolute left-7 top-[39px] w-6 h-6 object-contain"
+              transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+        >
+</div>
+<div class="absolute left-3 top-[700px] w-[92px] h-[102px] rounded-xl cursor-pointer transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-[#6B7280] hover:shadow-[0_0_22px_rgba(156,163,175,0.35)] active:scale-95">
+
+        <img
+            src="./images/Logout.svg"
+            alt="Logout"
+            class="absolute left-7 top-[39px] w-6 h-6 object-contain"
+              transition-all duration-300 ease-out
+           group-hover:scale-110
+           group-hover:[filter:brightness(0)_invert(1)]
+        >
+</div>
+
+
+
+</aside>
+
+       
+        <main class=" relative flex-1 bg-[#181A22]">
+         
+<div class="absolute left-1/2 top-6 -translate-x-1/2 flex items-center gap-3 w-[240px] h-12 px-4 rounded-lg bg-[#2D303E] border border-[#393C49]">
+
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="w-5 h-5 shrink-0"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="#E0E6E9"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <circle cx="11" cy="11" r="7"/>
+        <path d="m20 20-4-4"/>
+    </svg>
+
+    <input
+        type="search"
+        placeholder="Search for food,coffe,..."
+        class="w-full min-w-0 bg-transparent text-sm text-white placeholder:text-[#ABBBC2] outline-none"
+    >
+
+</div>
+
+
+    <div class="ml-6 mt-6 w-[633px]">
+
+        <header class="relative w-[633px] h-[122px]">
+
+           
+            <div class="relative w-[633px] h-[65px]">
+
+          
+<div class="relative w-[633px] h-[65px]">
+
+   
+    <h1 class="absolute left-0 top-0 w-max whitespace-nowrap text-[28px] leading-[140%] font-semibold text-white">
+        Restaurant Name
+    </h1>
+
+           <p id="current-date"
+   class="absolute left-0 top-[43px] w-max text-[16px] leading-[140%] font-normal text-[#E0E6E9]">
+</p>
+            </div>
+
+        </header>
+
+    </div>
+
+
+<div class="mx-10 mt-0">
+
+    <nav id="category-tabs"
+         class="relative flex w-full items-center justify-start gap-14 border-b border-[#414655]">
+
+        <button type="button"
+            class="category-tab pb-1 pt-1 text-[18px] leading-[140%] font-semibold text-[#EA7C69] whitespace-nowrap transition-colors duration-200"
+            aria-pressed="true">
+            Hot Dishes
+        </button>
+
+        <button type="button"
+            class="category-tab pb-1 pt-1 text-[18px] leading-[120%] font-semibold text-white whitespace-nowrap transition-colors duration-100"
+            aria-pressed="false">
+            Cold Dishes
+        </button>
+
+        <button type="button"
+            class="category-tab pb-1 pt-1 text-[18px] leading-[120%] font-semibold text-white whitespace-nowrap transition-colors duration-100"
+            aria-pressed="false">
+            Soup
+        </button>
+
+        <button type="button"
+            class="category-tab pb-1 pt-1 text-[18px] leading-[120%] font-semibold text-white whitespace-nowrap transition-colors duration-100"
+            aria-pressed="false">
+            Grill
+        </button>
+
+        <button type="button"
+            class="category-tab pb-1 pt-1 text-[18px] leading-[120%] font-semibold text-white whitespace-nowrap transition-colors duration-100"
+            aria-pressed="false">
+            Appetizer
+        </button>
+
+        <button type="button"
+            class="category-tab pb-1 pt-1 text-[18px] leading-[120%] font-semibold text-white whitespace-nowrap transition-colors duration-100"
+            aria-pressed="false">
+            Dessert
+        </button>
+
+     
+        <span id="category-indicator"
+            class="absolute bottom-[-2px] left-0 h-1 rounded-full bg-[#EA7C69] transition-all duration-300 ease-in-out">
+        </span>
+    </nav>
+</div>
+
+
+<div class="mx-6 mt-5 flex w-auto items-center justify-between">
+  
+    <h2 class="text-[22px] leading-[140%] font-semibold text-white">
+        Choose Dishes
+    </h2>
+
+  
+    <div class="relative">
+
+        <button
+            id="order-type-button"
+            type="button"
+            aria-expanded="false"
+            class="group flex items-center gap-3 rounded-lg px-3 py-2 text-[16px] font-medium text-[#E0E6E9] transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#2D303E] hover:text-white hover:shadow-lg active:scale-95"
+        >
+
+            <span id="order-type-label">Dine In</span>
+
+          
+            <svg
+                id="order-type-chevron"
+                class="h-4 w-4 transition-transform duration-300 group-hover:text-[#EA7C69]"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            >
+                <path d="m6 9 6 6 6-6"/>
+            </svg>
+
+        </button>
+
+     
+        <div
+            id="order-type-menu"
+            class="invisible pointer-events-none absolute right-0 top-full z-30 mt-2 min-w-[160px] origin-top-right scale-95 rounded-xl border border-[#414655] bg-[#252836] p-1 opacity-0 shadow-xl transition-all duration-200 ease-out"
+        >
+
+            <button data-order-type="Dine In"
+                class="w-full rounded-lg px-3 py-2 text-left text-sm text-[#E0E6E9] transition-colors hover:bg-[#393C49] hover:text-[#EA7C69]">
+                Dine In
+            </button>
+
+            <button data-order-type="Take Away"
+                class="w-full rounded-lg px-3 py-2 text-left text-sm text-[#E0E6E9] transition-colors hover:bg-[#393C49] hover:text-[#EA7C69]">
+                Take Away
+            </button>
+
+            <button data-order-type="Delivery"
+                class="w-full rounded-lg px-3 py-2 text-left text-sm text-[#E0E6E9] transition-colors hover:bg-[#393C49] hover:text-[#EA7C69]">
+                Delivery
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<div class="ml-28 mt-8 flex w-[633px] items-stretch justify-start gap-x-[110px]">
+
+ 
+    <div class="group relative flex w-[190px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+      
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl">
+        </div>
+
+      
+        <img src="./images/Image1.svg"
+             alt="Seafood noodles"
+             class="relative w-[150px] h-[150px] rounded-full object-cover transition-transform duration-500 ease-in-out hover:rotate-[15deg] hover:scale-110">
+
+       
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Spicy seasoned seafood noodles
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 2.29
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                20 Bowls available
+            </p>
+
+        </div>
+
+    </div>
+
+
+   
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl">
+        </div>
+
+        <img src="./images/Image2.svg"
+             alt="Salted Pasta"
+             class="relative w-[150px] h-[150px] rounded-full object-cover transition-transform duration-500 ease-in-out hover:rotate-[15deg] hover:scale-110">
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Salted Pasta with mushroom sauce
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 2.69
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                11 Bowls available
+            </p>
+
+        </div>
+
+    </div>
+
+
+   
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl">
+        </div>
+
+        <img src="./images/Image3.svg"
+             alt="Beef dumpling"
+             class="relative w-[150px] h-[150px] rounded-full object-cover transition-transform duration-500 ease-in-out hover:rotate-[15deg] hover:scale-110">
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Beef dumpling in hot and sour soup
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 2.99
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                16 Bowls available
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="ml-28 mt-8 flex w-[633px] items-stretch justify-start gap-x-[110px]">
+
+  
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl"></div>
+
+        <img
+            src="./images/Image4.svg"
+            alt="Food 4"
+            class="relative w-[148px] h-[148px] rounded-full object-cover transition-transform duration-500 ease-in-out group-hover:rotate-[15deg] group-hover:scale-110"
+        >
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Food Name 4
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 2.99
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                20 Bowls available
+            </p>
+
+        </div>
+    </div>
+
+
+  
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl"></div>
+
+        <img
+            src="./images/Image4.svg"
+            alt="Food 5"
+            class="relative w-[148px] h-[148px] rounded-full object-cover transition-transform duration-500 ease-in-out group-hover:rotate-[15deg] group-hover:scale-110"
+        >
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Food Name 5
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 3.49
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                15 Bowls available
+            </p>
+
+        </div>
+    </div>
+
+
+    
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl"></div>
+
+        <img
+            src="./images/Image 6.svg"
+            alt="Food 6"
+            class="relative w-[148px] h-[148px] rounded-full object-cover transition-transform duration-500 ease-in-out group-hover:rotate-[15deg] group-hover:scale-110"
+        >
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Food Name 6
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 4.29
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                12 Bowls available
+            </p>
+
+        </div>
+    </div>
+
+</div>
+
+
+<div class="ml-28 mt-8 flex w-[633px] items-stretch justify-start gap-x-[110px]">
+
+   
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl"></div>
+
+        <img
+            src="./images/Image 7.svg"
+            alt="Food 7"
+            class="relative w-[148px] h-[148px] rounded-full object-cover transition-transform duration-500 ease-in-out group-hover:rotate-[15deg] group-hover:scale-110"
+        >
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Food Name 7
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 3.99
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                20 Bowls available
+            </p>
+
+        </div>
+    </div>
+
+
+    
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl"></div>
+
+        <img
+            src="./images/Image 8.svg"
+            alt="Food 8"
+            class="relative w-[148px] h-[148px] rounded-full object-cover transition-transform duration-500 ease-in-out group-hover:rotate-[15deg] group-hover:scale-110"
+        >
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Food Name 8
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 4.49
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                15 Bowls available
+            </p>
+
+        </div>
+    </div>
+
+
+   
+    <div class="group relative flex w-[180px] shrink-0 flex-col items-center text-center cursor-pointer transition-transform duration-300 hover:-translate-y-2">
+
+        <div class="absolute inset-x-0 top-10 bottom-0 rounded-2xl bg-[#1F1D2B] transition-all duration-300 group-hover:bg-[#393C49] group-hover:shadow-xl"></div>
+
+        <img
+            src="./images/Image 9.svg"
+            alt="Food 9"
+            class="relative w-[148px] h-[148px] rounded-full object-cover transition-transform duration-500 ease-in-out group-hover:rotate-[15deg] group-hover:scale-110"
+        >
+
+        <div class="relative px-4 pt-4 pb-6">
+
+            <h3 class="text-sm font-medium leading-[140%] text-white">
+                Food Name 9
+            </h3>
+
+            <p class="mt-2 text-sm text-white">
+                $ 5.29
+            </p>
+
+            <p class="mt-1 text-sm text-[#ABBBC2]">
+                12 Bowls available
+            </p>
+
+        </div>
+    </div>
+
+</div>
+
+        </main>
+     
+
+<aside class="fixed top-0 right-0 z-30 w-[480px] h-screen rounded-lg bg-[#1F1D2B] overflow-y-auto">
+
+    <div class="px-6 pt-6">
+
+       
+        <h2 class="text-[20px] leading-[140%] font-semibold text-white">
+            Orders <span class="text-[#EA7C69]">#34567</span>
+        </h2>
+
+      
+        <div id="service-mode-tabs"
+             class="mt-6 grid grid-cols-3 gap-2">
+
+           
+            <button type="button"
+                aria-pressed="true"
+                class="service-mode-btn h-11 rounded-lg border border-[#EA7C69] bg-[#EA7C69] px-2 text-sm font-medium text-white shadow-[0_4px_14px_rgba(234,124,105,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg active:scale-95">
+                Dine In
+            </button>
+
+          
+            <button type="button"
+                aria-pressed="false"
+                class="service-mode-btn h-11 rounded-lg border border-[#393C49] bg-[#252836] px-2 text-sm font-medium text-[#E0E6E9] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#EA7C69] hover:shadow-lg active:scale-95">
+                To Go
+            </button>
+
+            
+            <button type="button"
+                aria-pressed="false"
+                class="service-mode-btn h-11 rounded-lg border border-[#393C49] bg-[#252836] px-2 text-sm font-medium text-[#E0E6E9] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#EA7C69] hover:shadow-lg active:scale-95">
+                Delivery
+            </button>
+
+        </div>
+
+<div class="mt-8 grid grid-cols-[minmax(0,1fr)_56px_64px] items-center gap-3 border-b border-[#393C49] px-1 pb-4">
+
+
+    <h3 class="text-[16px] leading-[140%] font-semibold text-white">
+        Item
+    </h3>
+
+    
+    <h3 class="text-[16px] leading-[140%] font-semibold text-white text-center">
+        Qty
+    </h3>
+
+  
+    <h3 class="text-[16px] leading-[140%] font-semibold text-white text-right">
+        Price
+    </h3>
+
+</div>
+
+    </div>
+
+<div class="mt-4 space-y-5 px-1">
+
+   
+    <div class="border-b border-[#393C49] pb-4">
+
+        
+        <div class="grid grid-cols-[minmax(0,1fr)_56px_64px] items-center gap-3">
+
+            
+            <div class="flex min-w-0 items-center gap-2">
+
+                <img src="./images/Image3.svg"
+                     alt="Food 1"
+                     class="h-12 w-12 shrink-0 rounded-full object-cover">
+
+                <div class="min-w-0">
+                    <h4 class="truncate text-[14px] font-medium text-white">
+                        Spicy seasoned seafood noodles
+                    </h4>
+                    <p class="mt-1 text-[13px] text-[#ABBBC2]">
+                        $ 2.29
+                    </p>
+                </div>
+
+            </div>
+
+            
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-[#393C49] text-white text-[16px] font-semibold">
+                2
+            </div>
+
+            
+            <p class="text-right text-[15px] font-semibold text-white whitespace-nowrap">
+                $ 4.58
+            </p>
+
+        </div>
+
+        
+        <div class="mt-3 grid grid-cols-[minmax(0,1fr)_56px] gap-3">
+
+            <input
+                type="text"
+                value="Please, just a little bit spicy only."
+                class="h-14 min-w-0 rounded-xl border border-[#393C49] bg-[#393C49] px-3 text-[13px] text-[#E0E6E9] outline-none transition-all duration-200 focus:border-[#EA7C69]"
+            >
+
+            <button type="button"
+                    aria-label="Remove item"
+                    class="flex h-14 w-14 items-center justify-center rounded-xl border border-[#EA7C69] transition-all duration-300 hover:bg-[#EA7C69] active:scale-95">
+
+                <img src="./images/Trash.svg"
+                     alt="Delete"
+                     class="h-6 w-6 object-contain">
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+   
+    <div class="border-b border-[#393C49] pb-4">
+
+        <div class="grid grid-cols-[minmax(0,1fr)_56px_64px] items-center gap-3">
+
+            <div class="flex min-w-0 items-center gap-2">
+
+                <img src="./images/Image1.svg"
+                     alt="Food 2"
+                     class="h-12 w-12 shrink-0 rounded-full object-cover">
+
+                <div class="min-w-0">
+                    <h4 class="truncate text-[14px] font-medium text-white">
+                        Salted pasta with mushroom sauce
+                    </h4>
+                    <p class="mt-1 text-[13px] text-[#ABBBC2]">
+                        $ 2.69
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-[#393C49] text-white text-[16px] font-semibold">
+                1
+            </div>
+
+            <p class="text-right text-[15px] font-semibold text-white whitespace-nowrap">
+                $ 2.69
+            </p>
+
+        </div>
+
+        <div class="mt-3 grid grid-cols-[minmax(0,1fr)_56px] gap-3">
+
+            <input
+                type="text"
+                placeholder="Order Note..."
+                class="h-14 min-w-0 rounded-xl border border-[#393C49] bg-[#393C49] px-3 text-[13px] text-[#E0E6E9] outline-none transition-all duration-200 focus:border-[#EA7C69]"
+            >
+
+            <button type="button"
+                    aria-label="Remove item"
+                    class="flex h-14 w-14 items-center justify-center rounded-xl border border-[#EA7C69] transition-all duration-300 hover:bg-[#EA7C69] active:scale-95">
+
+                <img src="./images/Trash.svg"
+                     alt="Delete"
+                     class="h-6 w-6 object-contain">
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    
+    <div class="border-b border-[#393C49] pb-4">
+
+        <div class="grid grid-cols-[minmax(0,1fr)_56px_64px] items-center gap-3">
+            <div class="flex min-w-0 items-center gap-2">
+
+                <img src="./images/Image 9.svg"
+                     alt="Food 3"
+                     class="h-12 w-12 shrink-0 rounded-full object-cover">
+
+                <div class="min-w-0">
+                    <h4 class="truncate text-[14px] font-medium text-white">
+                        Spicy instant noodle with special omelette
+                    </h4>
+                    <p class="mt-1 text-[13px] text-[#ABBBC2]">
+                        $ 3.49
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-[#393C49] text-white text-[16px] font-semibold">
+                3
+            </div>
+
+            <p class="text-right text-[15px] font-semibold text-white whitespace-nowrap">
+                $ 10.47
+            </p>
+
+        </div>
+
+        <div class="mt-3 grid grid-cols-[minmax(0,1fr)_56px] gap-3">
+
+            <input
+                type="text"
+                placeholder="Order Note..."
+                class="h-14 min-w-0 rounded-xl border border-[#393C49] bg-[#393C49] px-3 text-[13px] text-[#E0E6E9] outline-none transition-all duration-200 focus:border-[#EA7C69]"
+            >
+
+            <button type="button"
+                    aria-label="Remove item"
+                    class="flex h-14 w-14 items-center justify-center rounded-xl border border-[#EA7C69] transition-all duration-300 hover:bg-[#EA7C69] active:scale-95">
+
+                <img src="./images/Trash.svg"
+                     alt="Delete"
+                     class="h-6 w-6 object-contain">
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    
+    <div class="pb-4">
+
+        <div class="grid grid-cols-[minmax(0,1fr)_56px_64px] items-center gap-3">
+
+            <div class="flex min-w-0 items-center gap-2">
+
+                <img src="./images/Image 8.svg"
+                     alt="Food 4"
+                     class="h-12 w-12 shrink-0 rounded-full object-cover">
+
+                <div class="min-w-0">
+                    <h4 class="truncate text-[14px] font-medium text-white">
+                        Healthy noodle with spinach leaf
+                    </h4>
+                    <p class="mt-1 text-[13px] text-[#ABBBC2]">
+                        $ 3.29
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-[#393C49] text-white text-[16px] font-semibold">
+                1
+            </div>
+
+            <p class="text-right text-[15px] font-semibold text-white whitespace-nowrap">
+                $ 3.29
+            </p>
+
+        </div>
+
+        <div class="mt-3 grid grid-cols-[minmax(0,1fr)_56px] gap-3">
+
+            <input
+                type="text"
+                placeholder="Order Note..."
+                class="h-14 min-w-0 rounded-xl border border-[#393C49] bg-[#393C49] px-3 text-[13px] text-[#E0E6E9] outline-none transition-all duration-200 focus:border-[#EA7C69]"
+            >
+
+            <button type="button"
+                    aria-label="Remove item"
+                    class="flex h-14 w-14 items-center justify-center rounded-xl border border-[#EA7C69] transition-all duration-300 hover:bg-[#EA7C69] active:scale-95">
+
+                <img src="./images/Trash.svg"
+                     alt="Delete"
+                     class="h-6 w-6 object-contain">
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="mx-6 mt-5 pb-6">
+
+   
+    <div class="flex items-center justify-between mb-4">
+
+        <span class="text-[14px] font-normal text-[#ABBBC2]">
+            Discount
+        </span>
+
+        <span class="text-[14px] font-medium text-white">
+            $0
+        </span>
+
+    </div>
+
+  
+    <div class="flex items-center justify-between">
+
+        <span class="text-[14px] font-normal text-[#ABBBC2]">
+            Sub total
+        </span>
+
+        <span class="text-[15px] font-semibold text-white">
+            $21.03
+        </span>
+
+    </div>
+
+</div>
+
+<div class="mx-6 mb-6">
+
+    <button
+        type="button"
+        class="w-full h-[52px] rounded-lg bg-[#EA7C69] text-[15px] font-semibold text-white transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(234,124,105,0.30)] hover:brightness-110 active:scale-[0.98]"
+    >
+        Continue to Payment
+    </button>
+
+</div>
+</aside>
+
+    </div>
+<script>
+    const dateElement = document.getElementById("current-date");
+
+    const today = new Date();
+
+    dateElement.textContent = new Intl.DateTimeFormat("en-GB", {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+    }).format(today);
+</script>
+
+<script>
+    const tabs = document.querySelectorAll(".category-tab");
+    const indicator = document.getElementById("category-indicator");
+
+    function activateTab(tab) {
+
+        tabs.forEach(item => {
+            const active = item === tab;
+
+            item.classList.toggle("text-[#EA7C69]", active);
+            item.classList.toggle("text-white", !active);
+
+            item.setAttribute("aria-pressed", active);
+        });
+
+        indicator.style.width = tab.offsetWidth + "px";
+        indicator.style.transform =
+            `translateX(${tab.offsetLeft}px)`;
+    }
+
+    tabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+            activateTab(tab);
+        });
+    });
+
+    activateTab(tabs[0]);
+
+    window.addEventListener("resize", () => {
+        const activeTab = document.querySelector(
+            '.category-tab[aria-pressed="true"]'
+        );
+
+        if (activeTab) activateTab(activeTab);
+    });
+</script>
+
+<script>
+    const orderButton = document.getElementById("order-type-button");
+    const orderMenu = document.getElementById("order-type-menu");
+    const orderLabel = document.getElementById("order-type-label");
+    const orderChevron = document.getElementById("order-type-chevron");
+
+    function toggleOrderMenu(open) {
+
+        orderMenu.classList.toggle("invisible", !open);
+        orderMenu.classList.toggle("visible", open);
+
+        orderMenu.classList.toggle("opacity-0", !open);
+        orderMenu.classList.toggle("opacity-100", open);
+
+        orderMenu.classList.toggle("scale-95", !open);
+        orderMenu.classList.toggle("scale-100", open);
+
+        orderMenu.classList.toggle("pointer-events-none", !open);
+
+        orderChevron.classList.toggle("rotate-180", open);
+
+        orderButton.setAttribute("aria-expanded", open);
+    }
+
+    orderButton.addEventListener("click", () => {
+        const isOpen = orderButton.getAttribute("aria-expanded") === "true";
+        toggleOrderMenu(!isOpen);
+    });
+
+    document.querySelectorAll("[data-order-type]").forEach(item => {
+
+        item.addEventListener("click", () => {
+
+            orderLabel.textContent = item.dataset.orderType;
+
+            toggleOrderMenu(false);
+
+        });
+
+    });
+
+    document.addEventListener("click", (event) => {
+
+        if (!orderButton.parentElement.contains(event.target)) {
+            toggleOrderMenu(false);
+        }
+
+    });
+</script>
+
+<script>
+    const serviceButtons = document.querySelectorAll(
+        ".service-mode-btn"
+    );
+
+    serviceButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            serviceButtons.forEach(item => {
+
+                const active = item === button;
+
+                item.setAttribute("aria-pressed", active);
+
+                item.classList.toggle("bg-[#EA7C69]", active);
+                item.classList.toggle("border-[#EA7C69]", active);
+                item.classList.toggle("text-white", active);
+
+                item.classList.toggle("bg-[#252836]", !active);
+                item.classList.toggle("border-[#393C49]", !active);
+                item.classList.toggle("text-[#E0E6E9]", !active);
+
+                item.classList.toggle(
+                    "shadow-[0_4px_14px_rgba(234,124,105,0.22)]",
+                    active
+                );
+
+            });
+
+        });
+
+    });
+</script>
+
+
+
+
+
+
+</body>
+</html>
